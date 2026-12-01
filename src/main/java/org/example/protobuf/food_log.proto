@@ -1,0 +1,9 @@
+edition = "2024";
+
+
+
+message FoodLog {
+  string name = 1;
+  double quantity = 2;
+  int32 total_kcal = 3;
+}
